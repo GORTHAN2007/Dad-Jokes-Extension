@@ -10,7 +10,7 @@ A lightweight and fun Google Chrome extension that delivers random dad jokes wit
 
 ## 🛠️ Tech Stack
 - **HTML5**: For structuring the extension's popup interface.
-- **CSS3**: For styling the popup and making it visually appealing.
+- **CSS3**: For styling the popup and making it visually appealing and good looking.
 - **Vanilla JavaScript**: For fetching data from the API and dynamically updating the DOM.
 - **Chrome Extension API (Manifest V3)**: The modern standard for building secure and performant Chrome extensions.
 
